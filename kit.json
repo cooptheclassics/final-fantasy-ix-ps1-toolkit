@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "final-fantasy-ix-ps1-toolkit",
+  "name": "Final Fantasy IX Co-op Kit",
+  "system": "PlayStation",
+  "edition": "USA v1.0",
+  "mode": "2-4 players command party members",
+  "requirements": "Final Fantasy IX USA v1.0 ROM, PlayStation emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/final-fantasy-ix-ps1-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
